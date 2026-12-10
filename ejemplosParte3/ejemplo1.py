@@ -1,0 +1,2 @@
+#creacion series
+import pandas as pd
